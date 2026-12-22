@@ -1,0 +1,8 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #241238; color: #fff; font: 17px/1.6 -apple-system, system-ui, sans-serif; }
+.wrap { max-width: 40rem; margin: 0 auto; padding: 1.25rem; }
+a { color: #ffcc6b; }
+h1, h2 { line-height: 1.25; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+.name { font-weight: 800; font-size: 1.4rem; text-decoration: none; color: #fff; }
+.lede, footer { color: #cfc3dd; }
